@@ -55,3 +55,8 @@ node tests/converter.test.cjs
 ## 说明
 
 所有计算都在浏览器完成，不上传任何数据。
+
+## 更多工具
+
+- [设备测试](https://devicecheck.dpdns.org/)
+- [PDF 工具箱](https://pdftoolbox.dpdns.org/)
