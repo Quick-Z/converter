@@ -4,6 +4,8 @@
 
 纯静态页面，零构建、零依赖，可以直接部署到 Cloudflare Pages。
 
+在线地址：<https://quickconvert.dpdns.org>
+
 ## 功能
 
 ### 人民币大写
